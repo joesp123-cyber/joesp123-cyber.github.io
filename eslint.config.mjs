@@ -12,6 +12,9 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Standalone demo sites: built separately with Vite.
+    "demos-src/**",
+    "public/demos/**",
   ]),
 ]);
 
